@@ -1,4 +1,4 @@
-# Karan Jeeten Thakkar's CV
+# Karan Thakkar's CV
 
 - Email: [hello@karant.dev](mailto:hello@karant.dev)
 - Location: Ireland
